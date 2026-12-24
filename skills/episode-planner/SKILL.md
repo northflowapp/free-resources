@@ -1,5 +1,5 @@
 ---
-name: podcast-episode-planner
+name: episode-planner
 description: Plan a podcast episode or launch a new podcast show, step by step with clickable multiple-choice questions, then produce a dated production schedule and episode plan. Use when someone wants to plan, schedule or prepare a podcast episode, a guest interview, or a new show launch.
 license: Free to use and copy. By Northflow (https://northflow.io).
 ---
