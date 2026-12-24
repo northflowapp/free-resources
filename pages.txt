@@ -1,0 +1,5 @@
+# Short links for GitHub Pages.
+# Each line: <folder in skills/>  <short path>
+# Published at https://northflowapp.github.io/free-resources/<short path>/ (web page)
+# and https://northflowapp.github.io/free-resources/<short path>/SKILL.md (raw file)
+podcast-episode-planner  episode-planner
